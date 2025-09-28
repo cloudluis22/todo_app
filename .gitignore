@@ -1,0 +1,6 @@
+.venv/
+bonus/
+bonus_files/
+coding_exercises/
+exercises/
+__pycache__/
